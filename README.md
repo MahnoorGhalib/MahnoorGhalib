@@ -17,12 +17,13 @@ M.Sc. Artificial Intelligence student at FAU Erlangen-Nürnberg, Germany.
 | Multi-agent AI teams: researcher, writer and reviewer | [multi-agent-team](https://github.com/MahnoorGhalib/multi-agent-team) |
 | Office automation with Power Automate + Python | [power-automate-python-automation](https://github.com/MahnoorGhalib/power-automate-python-automation) |
 | Web and mobile app test automation | [ai-test-automation](https://github.com/MahnoorGhalib/ai-test-automation) |
+| Quality checks for chatbots and RAG apps (hallucination and regression tests) | [llm-eval-toolkit](https://github.com/MahnoorGhalib/llm-eval-toolkit) |
 
 Every project runs in an offline demo mode with fictional data, has automated tests, and explains the business problem it solves.
 
 ## Tools
 
-Python · LangGraph · LangChain · RAG · Gemini · Ollama · FastAPI · Streamlit · n8n · Power Automate · Power BI · Playwright
+Python · LangGraph · LangChain · RAG · LLM evaluation · Gemini · Ollama · FastAPI · Streamlit · n8n · Power Automate · Power BI · Playwright
 
 ## Contact
 
