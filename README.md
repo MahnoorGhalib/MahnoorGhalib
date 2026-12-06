@@ -19,12 +19,13 @@ M.Sc. Artificial Intelligence student at FAU Erlangen-Nürnberg, Germany.
 | Web and mobile app test automation | [ai-test-automation](https://github.com/MahnoorGhalib/ai-test-automation) |
 | Quality checks for chatbots and RAG apps (hallucination and regression tests) | [llm-eval-toolkit](https://github.com/MahnoorGhalib/llm-eval-toolkit) |
 | Invoice and receipt data extraction with checks (German and English) | [ai-document-extractor](https://github.com/MahnoorGhalib/ai-document-extractor) |
+| Ask your database questions in plain English (safe, read-only SQL) | [text-to-sql-agent](https://github.com/MahnoorGhalib/text-to-sql-agent) |
 
 Every project runs in an offline demo mode with fictional data, has automated tests, and explains the business problem it solves.
 
 ## Tools
 
-Python · LangGraph · LangChain · RAG · LLM evaluation · Pydantic · Gemini · Ollama · FastAPI · Streamlit · n8n · Power Automate · Power BI · Playwright
+Python · LangGraph · LangChain · RAG · LLM evaluation · Pydantic · SQL · Gemini · Ollama · FastAPI · Streamlit · n8n · Power Automate · Power BI · Playwright
 
 ## Contact
 
